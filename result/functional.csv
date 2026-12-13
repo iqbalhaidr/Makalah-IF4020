@@ -1,0 +1,5 @@
+algorithm,valid_ok,tamper_rejected,mismatch_rejected
+ML-DSA-44,True,True,True
+ML-DSA-65,True,True,True
+SLH-DSA-SHA2-128s,True,True,True
+SLH-DSA-SHA2-128f,True,True,True
